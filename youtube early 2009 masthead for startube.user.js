@@ -166,14 +166,13 @@
       env = document.createElement('span');
       env.className = 'yt09-env';
       btn.appendChild(env);
-    }    
-    
-css(env, {
+   }
+   css(env, {
    display: 'block',
    order: unread ? '2' : '1',
    width: unread ? '21px' : '14px',
    height: '15px',
-   margin: '0',
+   'margin-top': '-2px',
    padding: '0',
    border: '0',
    background: `url("${unread ? ENV_UNREAD : ENV_READ}") no-repeat 0 0`,
@@ -195,7 +194,7 @@ css(env, {
      order: '1',
      position: 'static',
      height: '15px',
-     margin: '0 2px 0 0',
+     margin: '2px 2px 0 0',
      padding: '0',
      background: 'none',
      border: '0',
