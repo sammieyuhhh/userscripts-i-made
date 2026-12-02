@@ -143,17 +143,18 @@
     const wrap = btn.querySelector('.yt-uix-button-icon-wrapper');
     const badge = btn.querySelector('.yt-uix-button-content');
 
-    css(btn, {
-      display: 'inline-block',
-      order: '1',
-      margin: '0',
-      padding: '0',
-      position: 'relative',
-      overflow: 'visible',
-      width: 'auto',
-      'min-width': '0',
-      visibility: 'visible',
-      opacity: '1',
+  css(btn, {
+    display: 'inline-flex',
+    'align-items': 'center',
+    order: '1',
+    margin: '0',
+    padding: '0',
+    position: 'relative',
+    overflow: 'visible',
+    width: 'auto',
+    'min-width': '0',
+    visibility: 'visible',
+    opacity: '1',
     });
 
     // hide the page's own bell and red count, draw our own envelope inside the button
@@ -165,16 +166,18 @@
       env = document.createElement('span');
       env.className = 'yt09-env';
       btn.appendChild(env);
-    }
-    css(env, {
-      display: 'block',
-      width: unread ? '21px' : '14px',
-      height: '15px',
-      margin: '-3px 0 0 2px',
-      padding: '0',
-      border: '0',
-      background: `url("${unread ? ENV_UNREAD : ENV_READ}") no-repeat 0 0`,
-    });
+    }    
+    
+css(env, {
+   display: 'block',
+   order: unread ? '2' : '1',
+   width: unread ? '21px' : '14px',
+   height: '15px',
+   margin: '0',
+   padding: '0',
+   border: '0',
+   background: `url("${unread ? ENV_UNREAD : ENV_READ}") no-repeat 0 0`,
+});
 
     let count = btn.querySelector('.yt09-unread');
     if (!unread) {
@@ -189,20 +192,19 @@
       btn.appendChild(count);
     }
     css(count, {
-      position: 'absolute',
-      left: '0',
-      top: '-3px',
-      height: '15px',
-      margin: '0',
-      padding: '0',
-      background: 'none',
-      border: '0',
-      color: '#666',
-      'font-size': '13px',
-      'font-weight': 'normal',
-      'line-height': '15px',
-      'pointer-events': 'none',
-    });
+     order: '1',
+     position: 'static',
+     height: '15px',
+     margin: '0 2px 0 0',
+     padding: '0',
+     background: 'none',
+     border: '0',
+     color: '#666',
+     'font-size': '13px',
+     'font-weight': 'normal',
+     'line-height': '15px',
+     'pointer-events': 'none',
+});
 
     const num = /\d+/.exec(badge ? badge.textContent : '');
     count.textContent = num ? `(${num[0]})` : '';
