@@ -6,6 +6,8 @@
 // @author       sammie
 // @license      MIT
 // @match        https://www.youtube.com/*
+// @icon         https://www.youtube.com/s/desktop/71ca99b3/img/logos/favicon.ico
+// @icon64       https://www.youtube.com/s/desktop/daa4e47c/img/logos/favicon_96x96.png
 // @run-at       document-idle
 // @noframes
 // @grant        GM_getValue
