@@ -208,7 +208,6 @@ css(env, {
 
     const num = /\d+/.exec(badge ? badge.textContent : '');
     count.textContent = num ? `(${num[0]})` : '';
-    css(env, { 'margin-left': `${count.offsetWidth + 2}px` });
     fitName(btn, env);
   }
 
