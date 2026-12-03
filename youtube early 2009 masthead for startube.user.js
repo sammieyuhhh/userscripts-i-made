@@ -159,7 +159,6 @@
     opacity: '1',
     });
 
-    // hide the page's own bell and red count, draw our own envelope inside the button
     if (wrap) css(wrap, { display: 'none' });
     if (badge) css(badge, { display: 'none' });
 
@@ -175,6 +174,7 @@
    width: unread ? '21px' : '14px',
    height: '15px',
    'margin-top': '-3px',
+   'margin-left': '0px',
    padding: '0',
    border: '0',
    background: `url("${unread ? ENV_UNREAD : ENV_READ}") no-repeat 0 0`,
@@ -196,7 +196,7 @@
      order: '1',
      position: 'static',
      height: '15px',
-     margin: '3px 2px 0 0',
+     margin: '0px 4px 0 0',
      padding: '0',
      background: 'none',
      border: '0',
